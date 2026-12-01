@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1622"/>
+      <stop offset="55%" stop-color="#12293d"/>
+      <stop offset="100%" stop-color="#1d3d55"/>
+    </linearGradient>
+    <linearGradient id="w1" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#336791" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#5aa0c8" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#274b68" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#2f6f8f" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="w3" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1b3a52" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#24485f" stop-opacity="0.35"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#6cb7e0" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#6cb7e0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="12%" cy="88%" r="40%">
+      <stop offset="0%" stop-color="#7ec3e8" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#7ec3e8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="44" height="44" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#7fb7d8" opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect width="1920" height="1080" fill="url(#dots)"/>
+  <rect width="1920" height="1080" fill="url(#glow)"/>
+  <rect width="1920" height="1080" fill="url(#glow2)"/>
+
+  <path d="M0,760 C260,700 420,820 690,790 C960,760 1100,640 1380,660 C1600,676 1760,740 1920,710 L1920,1080 L0,1080 Z" fill="url(#w3)"/>
+  <path d="M0,850 C320,800 520,900 820,870 C1120,840 1260,730 1520,760 C1700,780 1820,830 1920,815 L1920,1080 L0,1080 Z" fill="url(#w2)"/>
+  <path d="M0,930 C300,890 560,980 880,950 C1180,922 1340,830 1600,860 C1740,876 1840,910 1920,900 L1920,1080 L0,1080 Z" fill="url(#w1)"/>
+
+  <g stroke="#87c1e0" stroke-opacity="0.14" stroke-width="2" fill="none">
+    <path d="M1380,200 C1500,150 1620,240 1750,190"/>
+    <path d="M1420,330 C1540,290 1650,360 1790,320"/>
+    <path d="M1380,200 C1400,250 1410,290 1420,330"/>
+    <path d="M1750,190 C1780,240 1790,280 1790,320"/>
+  </g>
+  <g fill="#a8d4ec">
+    <circle cx="1380" cy="200" r="5" opacity="0.5"/>
+    <circle cx="1750" cy="190" r="5" opacity="0.5"/>
+    <circle cx="1420" cy="330" r="4" opacity="0.4"/>
+    <circle cx="1790" cy="320" r="4" opacity="0.4"/>
+  </g>
+</svg>
